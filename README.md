@@ -4,9 +4,9 @@
 
 这是一个支持多人实时协作的在线表格系统，允许多个用户同时编辑同一个电子表格，实时同步数据变化。
 
-## 技术选型（待定）
+## 技术选型
 
-- 前端框架：待选
+- 前端框架：Vue 3（Composition API + script setup）+ Vite + TypeScript
 - 后端框架：待选
 - 实时通信：WebSocket / WebRTC
 - 数据存储：待定
@@ -28,6 +28,9 @@
 ## 快速开始
 
 ```bash
+# 进入前端项目
+cd frontend
+
 # 安装依赖
 npm install
 
